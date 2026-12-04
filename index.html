@@ -1,0 +1,1861 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VerveHealth — Virtual Care Built Around You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <!-- Top Announcement Slider Strip -->
+  <div class="announcement-bar" id="announcementBar" role="region" aria-label="Clinic updates">
+    <div class="announcement-inner">
+      <button
+        type="button"
+        class="announcement-nav-btn"
+        id="announcementPrev"
+        aria-label="Previous announcement"
+      >
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+          <path d="M7.5 2.5L4 6l3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+
+      <div class="announcement-stage" aria-live="polite">
+        <p class="announcement-text" id="announcementText">
+          Same-day virtual visits now open across all 50 states — Most major insurance accepted.
+          <a href="pricing.html" class="announcement-link">Check coverage</a>
+        </p>
+      </div>
+
+      <button
+        type="button"
+        class="announcement-nav-btn"
+        id="announcementNext"
+        aria-label="Next announcement"
+      >
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+          <path d="M4.5 2.5L8 6l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+
+      <button
+        type="button"
+        class="announcement-close"
+        id="closeAnnouncement"
+        aria-label="Dismiss announcement"
+      >
+        <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+          <path d="M11 3L3 11M3 3l8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-shell">
+      <div class="header-left">
+        <a href="index.html" class="brand-logo" aria-label="VerveHealth Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+              <rect width="28" height="28" rx="8" fill="#3DD6A5" />
+              <path
+                d="M7.5 14.5h3.2l2.1-4.8 3.1 8.6 2.1-3.8h2.5"
+                stroke="#0B221C"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <span class="brand-wordmark">Verve</span>
+        </a>
+
+        <!-- Primary Desktop Navigation -->
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li class="nav-item has-dropdown">
+              <button type="button" class="nav-trigger" aria-expanded="false">
+                <span>Care areas</span>
+                <svg class="chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                  <path d="M2.5 4.5L6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div class="dropdown-menu" role="menu">
+                <a href="products.html?category=weight-loss" role="menuitem">Weight Loss &amp; Metabolic</a>
+                <a href="products.html?category=sex-booster" role="menuitem">Sexual Vitality &amp; Boosters</a>
+                <a href="products.html?format=injection" role="menuitem">Weekly &amp; Peptide Injections</a>
+                <a href="products.html?format=capsule" role="menuitem">Daily Oral Capsules</a>
+              </div>
+            </li>
+
+            <li class="nav-item has-dropdown">
+              <button type="button" class="nav-trigger" aria-expanded="false">
+                <span>How it works</span>
+                <svg class="chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                  <path d="M2.5 4.5L6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div class="dropdown-menu" role="menu">
+                <a href="intake.html" role="menuitem">1. 5-Minute Health Intake</a>
+                <a href="how-it-works.html" role="menuitem">2. Same-Day Clinician Review</a>
+                <a href="products.html" role="menuitem">3. Custom Rx &amp; Delivery</a>
+              </div>
+            </li>
+
+            <li class="nav-item">
+              <a href="products.html" class="nav-link">Shop Rx</a>
+            </li>
+
+            <li class="nav-item has-dropdown">
+              <button type="button" class="nav-trigger" aria-expanded="false">
+                <span>Insurance &amp; pricing</span>
+                <svg class="chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                  <path d="M2.5 4.5L6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div class="dropdown-menu" role="menu">
+                <a href="pricing.html" role="menuitem">Accepted Insurance Plans</a>
+                <a href="pricing.html" role="menuitem">Transparent Self-Pay</a>
+                <a href="checkout.html" role="menuitem">HSA &amp; FSA Checkout</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Right Actions -->
+      <div class="header-right">
+        <div class="nav-item has-dropdown desktop-only">
+          <button type="button" class="nav-trigger" aria-expanded="false">
+            <span>About Verve</span>
+            <svg class="chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M2.5 4.5L6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="dropdown-menu dropdown-menu-right" role="menu">
+            <a href="about.html" role="menuitem">Board-Certified Clinicians</a>
+            <a href="how-it-works.html" role="menuitem">Clinical Standards</a>
+            <a href="#patient-stories" role="menuitem">Patient Stories</a>
+          </div>
+        </div>
+
+        <button type="button" class="header-cart-btn" data-open-bag aria-label="Open treatment bag">
+          <span>Bag</span>
+          <span class="cart-badge-count is-empty" data-cart-count>0</span>
+        </button>
+        <a href="portal.html" class="btn btn-outline desktop-only">Patient Portal</a>
+        <a href="intake.html" class="btn btn-primary">Book a visit</a>
+
+        <button
+          type="button"
+          class="mobile-toggle"
+          id="mobileMenuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+    <div class="header-scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav aria-label="Mobile navigation">
+        <a href="products.html" class="mobile-link">Treatments</a>
+        <a href="how-it-works.html" class="mobile-link">How it works</a>
+        <a href="pricing.html" class="mobile-link">Insurance &amp; pricing</a>
+        <a href="about.html" class="mobile-link">About Verve</a>
+        <div class="mobile-actions">
+          <a href="portal.html" class="btn btn-outline">Patient Portal</a>
+          <a href="intake.html" class="btn btn-primary">Book a visit</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Banner Section -->
+  <main>
+    <section class="hero-banner" id="heroBanner" aria-label="Hero banner">
+      <div class="hero-media">
+        <img
+          src="assets/images/hero-banner.jpg"
+          alt="Three smiling adults relaxing together in warm natural light"
+          class="hero-image is-active"
+          data-hero-bg="0"
+        />
+        <img
+          src="assets/images/showcase-care.jpg"
+          alt="Healthy couple walking along a sunlit green coastal trail"
+          class="hero-image"
+          data-hero-bg="1"
+        />
+        <img
+          src="assets/images/card-metabolic.jpg"
+          alt="Smiling woman stretching outdoors in morning sunlight"
+          class="hero-image"
+          data-hero-bg="2"
+        />
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-content">
+        <!-- Bottom-left Editorial Headline -->
+        <div class="hero-headline-wrap" id="heroHeadlineWrap">
+          <span class="hero-kicker">
+            <span class="kicker-dot" aria-hidden="true"></span>
+            <span id="heroKickerText">Evidence-based virtual clinic</span>
+          </span>
+          <h1 class="hero-title" id="heroTitle">
+            CARE BUILT<br />
+            AROUND YOU
+          </h1>
+          <p class="hero-subtitle" id="heroSubtitle">
+            Connect with a board-certified clinician in days, not months—with custom lab panels and prescriptions delivered to your door.
+          </p>
+        </div>
+
+        <!-- Bottom-right Interactive Care Plan Story Card -->
+        <aside class="care-card" aria-label="Patient care examples">
+          <div class="care-card-top">
+            <blockquote class="care-quote" id="careQuote">
+              “I finally had a doctor connect my fatigue, sleep, and lab results in a single visit.”
+            </blockquote>
+            <div class="care-controls">
+              <button type="button" class="carousel-btn" id="prevSlide" aria-label="Previous care story">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M8.75 3.5L5.25 7l3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <button type="button" class="carousel-btn" id="nextSlide" aria-label="Next care story">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M5.25 3.5L8.75 7l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="care-plan-section">
+            <div class="care-plan-header">
+              <p class="care-plan-label">YOUR CARE PLAN MAY INCLUDE:</p>
+              <div class="care-dots" id="careDots" aria-label="Slide indicators"></div>
+            </div>
+
+            <div class="care-items-grid" id="careItemsGrid">
+              <!-- Populated & updated dynamically via js/main.js -->
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Segmented Progress-Line Hero Slider Nav -->
+      <div class="hero-progress-nav" id="heroProgressNav" role="tablist" aria-label="Hero slides">
+        <button type="button" class="hero-segment is-active" role="tab" aria-selected="true" aria-label="Slide 1: Personalized Care" data-hero-slide="0">
+          <span class="hero-segment-track">
+            <span class="hero-segment-fill"></span>
+          </span>
+        </button>
+        <button type="button" class="hero-segment" role="tab" aria-selected="false" aria-label="Slide 2: Weight & Metabolic Care" data-hero-slide="1">
+          <span class="hero-segment-track">
+            <span class="hero-segment-fill"></span>
+          </span>
+        </button>
+        <button type="button" class="hero-segment" role="tab" aria-selected="false" aria-label="Slide 3: Vitality & Longevity" data-hero-slide="2">
+          <span class="hero-segment-track">
+            <span class="hero-segment-fill"></span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Section 2: Flush Trust & Social-Proof Strip -->
+    <section class="trust-strip" aria-label="Clinic trust highlights">
+      <div class="trust-container">
+        <ul class="trust-list">
+          <li class="trust-item">
+            <span class="trust-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+                <path
+                  d="M10 2.5l1.9 3.9 4.3.6-3.1 3 .7 4.3-3.8-2-3.8 2 .7-4.3-3.1-3 4.3-.6L10 2.5z"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            <div class="trust-copy">
+              <strong class="trust-title">4.9★ average rating</strong>
+              <span class="trust-meta"><span data-count="24">24</span>k+ verified reviews</span>
+            </div>
+          </li>
+
+          <li class="trust-item">
+            <span class="trust-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+                <path
+                  d="M10 17s6-3.8 6-8.4A3.6 3.6 0 0010 6a3.6 3.6 0 00-6 2.6C4 13.2 10 17 10 17z"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            <div class="trust-copy">
+              <strong class="trust-title"><span data-count="450">450</span>k+ virtual visits</strong>
+              <span class="trust-meta">Board-certified in 50 states</span>
+            </div>
+          </li>
+
+          <li class="trust-item">
+            <span class="trust-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+                <rect x="2.5" y="4.5" width="15" height="11" rx="2.5" stroke="currentColor" stroke-width="1.6" />
+                <path d="M2.5 8.5h15" stroke="currentColor" stroke-width="1.6" />
+                <path d="M6 12.2h3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </span>
+            <div class="trust-copy">
+              <strong class="trust-title">Insurance &amp; HSA/FSA</strong>
+              <span class="trust-meta">Clear self-pay pricing</span>
+            </div>
+          </li>
+
+          <li class="trust-item">
+            <span class="trust-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+                <circle cx="10" cy="10" r="7.2" stroke="currentColor" stroke-width="1.6" />
+                <path d="M10 6v4.2l2.8 1.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </span>
+            <div class="trust-copy">
+              <strong class="trust-title">Same-day availability</strong>
+              <span class="trust-meta">Labs &amp; Rx shipped to you</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Section 3: Care Programs & Treatments Slider -->
+    <section class="programs-section" id="care-programs" aria-label="Featured care programs">
+      <div class="programs-header">
+        <div class="programs-heading">
+          <span class="section-eyebrow">Personalized Treatments</span>
+          <h2 class="section-title">Explore care built for your goals</h2>
+        </div>
+
+        <div class="slider-controls" aria-label="Slider controls">
+          <button
+            type="button"
+            class="slider-arrow"
+            id="programsPrev"
+            aria-label="Previous programs"
+            disabled
+          >
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M10 3.5L5.5 8l4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="slider-arrow"
+            id="programsNext"
+            aria-label="Next programs"
+          >
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M6 3.5L10.5 8 6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="programs-track" id="programsTrack" tabindex="0" role="region" aria-label="Scrollable care program cards">
+        <!-- Card 1 -->
+        <article class="program-card" data-blog-url="blog.html?topic=metabolic-care">
+          <div class="program-media">
+            <img src="assets/images/card-metabolic.jpg" alt="Smiling woman stretching outdoors in warm morning light" loading="lazy" />
+            <span class="program-tag">Metabolic Care</span>
+            <span class="program-pill">Rx + Coaching</span>
+          </div>
+          <div class="program-body">
+            <div class="program-title-row">
+              <h3 class="program-title">Reach your metabolic goals</h3>
+              <a href="blog.html?topic=metabolic-care" class="program-link-icon" aria-label="Explore Metabolic Care">
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 8h9m0 0L9 4.5M12.5 8L9 11.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+            <p class="program-desc">
+              Clinician-guided GLP-1 and oral metabolic options paired with nutrition planning and regular progress check-ins.
+            </p>
+            <div class="program-footer">
+              <span>Includes lab monitoring</span>
+              <a href="blog.html?topic=metabolic-care" class="program-cta">Learn more</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="program-card" data-blog-url="blog.html?topic=hormone-balance">
+          <div class="program-media">
+            <img src="assets/images/card-hormone.jpg" alt="Confident woman standing near sunlit indoor greenery" loading="lazy" />
+            <span class="program-tag">Hormone Balance</span>
+            <span class="program-pill">Insurance Eligible</span>
+          </div>
+          <div class="program-body">
+            <div class="program-title-row">
+              <h3 class="program-title">Restore energy &amp; hormone balance</h3>
+              <a href="blog.html?topic=hormone-balance" class="program-link-icon" aria-label="Explore Hormone Balance">
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 8h9m0 0L9 4.5M12.5 8L9 11.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+            <p class="program-desc">
+              Personalized thyroid, perimenopause, and vitality protocols designed to calm hot flashes, fatigue, and brain fog.
+            </p>
+            <div class="program-footer">
+              <span>Board-certified specialists</span>
+              <a href="blog.html?topic=hormone-balance" class="program-cta">Learn more</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="program-card" data-blog-url="blog.html?topic=longevity-labs">
+          <div class="program-media">
+            <img src="assets/images/plan-labs.jpg" alt="Minimalist sage-green at-home biomarker lab testing kit" loading="lazy" />
+            <span class="program-tag">At-Home Labs</span>
+            <span class="program-pill">80+ Biomarkers</span>
+          </div>
+          <div class="program-body">
+            <div class="program-title-row">
+              <h3 class="program-title">Decode your baseline health</h3>
+              <a href="blog.html?topic=longevity-labs" class="program-link-icon" aria-label="Explore At-Home Labs">
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 8h9m0 0L9 4.5M12.5 8L9 11.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+            <p class="program-desc">
+              Comprehensive metabolic, hormone, and nutrient testing at home or a local lab—reviewed line-by-line with your doctor.
+            </p>
+            <div class="program-footer">
+              <span>Results in 3–5 days</span>
+              <a href="blog.html?topic=longevity-labs" class="program-cta">Learn more</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="program-card" data-blog-url="blog.html?topic=sleep-stress">
+          <div class="program-media">
+            <img src="assets/images/plan-supplement.jpg" alt="Amber dropper bottle and daily wellness formulation" loading="lazy" />
+            <span class="program-tag">Sleep &amp; Stress</span>
+            <span class="program-pill">Daily Formulas</span>
+          </div>
+          <div class="program-body">
+            <div class="program-title-row">
+              <h3 class="program-title">Reclaim deep, steady sleep</h3>
+              <a href="blog.html?topic=sleep-stress" class="program-link-icon" aria-label="Explore Sleep and Stress">
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 8h9m0 0L9 4.5M12.5 8L9 11.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+            <p class="program-desc">
+              Non-habit-forming prescription support and targeted adaptogen regimens tailored to cortisol rhythm and sleep onset.
+            </p>
+            <div class="program-footer">
+              <span>Free pharmacy delivery</span>
+              <a href="blog.html?topic=sleep-stress" class="program-cta">Learn more</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="program-card" data-blog-url="blog.html?topic=dermatology">
+          <div class="program-media">
+            <img src="assets/images/card-skin.jpg" alt="Minimalist cream and sage prescription skincare bottles on stone" loading="lazy" />
+            <span class="program-tag">Dermatology</span>
+            <span class="program-pill">Custom Rx</span>
+          </div>
+          <div class="program-body">
+            <div class="program-title-row">
+              <h3 class="program-title">Clarify &amp; renew your skin</h3>
+              <a href="blog.html?topic=dermatology" class="program-link-icon" aria-label="Explore Dermatology">
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 8h9m0 0L9 4.5M12.5 8L9 11.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+            <p class="program-desc">
+              Dermatologist-compounded creams for adult acne, rosacea, and cellular skin aging—adjusted as your skin responds.
+            </p>
+            <div class="program-footer">
+              <span>Photo consults included</span>
+              <a href="blog.html?topic=dermatology" class="program-cta">Learn more</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="program-card" data-blog-url="blog.html?topic=primary-care">
+          <div class="program-media">
+            <img src="assets/images/plan-consult.jpg" alt="Doctor smiling on a tablet video consultation" loading="lazy" />
+            <span class="program-tag">Primary Care</span>
+            <span class="program-pill">Same-Day Visit</span>
+          </div>
+          <div class="program-body">
+            <div class="program-title-row">
+              <h3 class="program-title">Virtual urgent &amp; primary care</h3>
+              <a href="blog.html?topic=primary-care" class="program-link-icon" aria-label="Explore Primary Care">
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 8h9m0 0L9 4.5M12.5 8L9 11.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+            <p class="program-desc">
+              Same-day video visits for everyday symptoms, medication refills, and preventive care plans with direct messaging.
+            </p>
+            <div class="program-footer">
+              <span>Most insurance accepted</span>
+              <a href="blog.html?topic=primary-care" class="program-cta">Learn more</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 4: Personalized Care Tracking Showcase & Ecosystem Logos -->
+    <section class="personalized-section" id="care-tracker" aria-label="Personalized care tracking">
+      <div class="personalized-container">
+        <div class="personalized-intro">
+          <span class="tracker-badge">Verve Care Companion</span>
+          <h2 class="personalized-title">
+            Your progress,<br />
+            clearly mapped out
+          </h2>
+          <p class="personalized-subtitle">
+            Track prescription milestones, biomarker trends, and clinician check-ins in one calm dashboard—built to adapt as your body responds.
+          </p>
+
+          <div class="personalized-actions">
+            <a href="intake.html" class="btn-dark-pill">Start your plan</a>
+            <div class="track-switcher" role="tablist" aria-label="Preview health tracking modes">
+              <button
+                type="button"
+                class="track-tab is-active"
+                role="tab"
+                aria-selected="true"
+                data-track="metabolic"
+              >
+                Metabolic
+              </button>
+              <button
+                type="button"
+                class="track-tab"
+                role="tab"
+                aria-selected="false"
+                data-track="hormone"
+              >
+                Hormone &amp; Energy
+              </button>
+              <button
+                type="button"
+                class="track-tab"
+                role="tab"
+                aria-selected="false"
+                data-track="sleep"
+              >
+                Sleep Recovery
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="showcase-frame">
+          <img
+            src="assets/images/showcase-care.jpg"
+            alt="Two smiling adults walking along a sunlit green coastal hillside trail"
+            class="showcase-image"
+            loading="lazy"
+          />
+          <div class="showcase-scrim" aria-hidden="true"></div>
+
+          <div class="clinician-chip">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>Dr. Elena Vance, MD · Care plan synced today</span>
+          </div>
+
+          <div class="hud-card" aria-live="polite">
+            <div class="hud-top">
+              <span class="hud-label" id="hudLabel">Metabolic Progress</span>
+              <span class="hud-status" id="hudStatus">Optimal</span>
+            </div>
+
+            <div class="hud-chart-row">
+              <svg class="hud-sparkline" viewBox="0 0 180 62" fill="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="hudFill" x1="0" y1="0" x2="0" y2="62" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#3DD6A5" stop-opacity="0.34" />
+                    <stop offset="100%" stop-color="#3DD6A5" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <path id="hudArea" d="M4 14 C 46 14, 72 34, 114 40 C 140 44, 158 46, 172 47 L 172 60 L 4 60 Z" fill="url(#hudFill)" />
+                <path id="hudPath" d="M4 14 C 46 14, 72 34, 114 40 C 140 44, 158 46, 172 47" stroke="rgba(255,255,255,0.9)" stroke-width="2.2" stroke-linecap="round" />
+                <circle id="hudDot" cx="172" cy="47" r="4.5" fill="#3DD6A5" stroke="#ffffff" stroke-width="1.5" />
+              </svg>
+
+              <div class="hud-metric-block">
+                <strong class="hud-metric" id="hudMetric">-18 lbs</strong>
+                <span class="hud-period" id="hudPeriod">6 months</span>
+              </div>
+            </div>
+
+            <div class="hud-rows">
+              <div class="hud-row">
+                <span class="hud-row-key" id="hudKey1">Monthly pace</span>
+                <span class="hud-row-val" id="hudVal1">-3.5 lbs avg</span>
+              </div>
+              <div class="hud-row">
+                <span class="hud-row-key" id="hudKey2">Next clinician review</span>
+                <span class="hud-row-val" id="hudVal2">May 28</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ecosystem & Network Compatibility Bar -->
+      <div class="ecosystem-strip" aria-label="Supported health platforms, labs, and insurance partners">
+        <p class="ecosystem-caption">Connected with leading labs, wearables, and health networks</p>
+        <div class="ecosystem-marquee">
+          <div class="ecosystem-track">
+            <div class="ecosystem-item">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M10 16.5s-5.5-3.4-5.5-7.4A3.2 3.2 0 0110 6.7a3.2 3.2 0 015.5 2.4c0 4-5.5 7.4-5.5 7.4z" fill="currentColor" />
+              </svg>
+              <span>Apple Health</span>
+            </div>
+            <div class="ecosystem-item">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="10" cy="10" r="6.5" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="10" cy="10" r="2.4" fill="currentColor" />
+              </svg>
+              <span>Oura Ring</span>
+            </div>
+            <div class="ecosystem-item">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 15L10 4l5 11H5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+              </svg>
+              <span>Labcorp</span>
+            </div>
+            <div class="ecosystem-item">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <rect x="4" y="4" width="12" height="12" rx="3" stroke="currentColor" stroke-width="1.8" />
+                <path d="M10 7v6M7 10h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+              <span>Quest Diagnostics</span>
+            </div>
+            <div class="ecosystem-item">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Aetna</span>
+            </div>
+            <div class="ecosystem-item">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M10 3v14M3 10h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+              </svg>
+              <span>BlueCross</span>
+            </div>
+            <div class="ecosystem-item">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="7" cy="10" r="3" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="13" cy="10" r="3" stroke="currentColor" stroke-width="1.8" />
+              </svg>
+              <span>Dexcom</span>
+            </div>
+
+            <!-- Duplicate sequence for seamless marquee -->
+            <div class="ecosystem-item" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+                <path d="M10 16.5s-5.5-3.4-5.5-7.4A3.2 3.2 0 0110 6.7a3.2 3.2 0 015.5 2.4c0 4-5.5 7.4-5.5 7.4z" fill="currentColor" />
+              </svg>
+              <span>Apple Health</span>
+            </div>
+            <div class="ecosystem-item" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+                <circle cx="10" cy="10" r="6.5" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="10" cy="10" r="2.4" fill="currentColor" />
+              </svg>
+              <span>Oura Ring</span>
+            </div>
+            <div class="ecosystem-item" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+                <path d="M5 15L10 4l5 11H5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+              </svg>
+              <span>Labcorp</span>
+            </div>
+            <div class="ecosystem-item" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+                <rect x="4" y="4" width="12" height="12" rx="3" stroke="currentColor" stroke-width="1.8" />
+                <path d="M10 7v6M7 10h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+              <span>Quest Diagnostics</span>
+            </div>
+            <div class="ecosystem-item" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+                <path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Aetna</span>
+            </div>
+            <div class="ecosystem-item" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+                <path d="M10 3v14M3 10h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+              </svg>
+              <span>BlueCross</span>
+            </div>
+            <div class="ecosystem-item" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+                <circle cx="7" cy="10" r="3" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="13" cy="10" r="3" stroke="currentColor" stroke-width="1.8" />
+              </svg>
+              <span>Dexcom</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Weight Loss & Sexual Booster Rx Formulations (hidden for now) -->
+    <section class="specialty-rx-section" id="rx-products" aria-label="Weight loss and sexual vitality products" hidden>
+      <div class="specialty-container">
+        <div class="specialty-header">
+          <div class="specialty-heading">
+            <span class="section-eyebrow">Targeted Rx Formulations</span>
+            <h2 class="section-title">Precision weight &amp; vitality care, delivered</h2>
+            <p class="specialty-subtitle">
+              Clinician-prescribed weight loss and sexual performance boosters—available in weekly micro-dosed injections or daily capsules shipped discreetly to your door.
+            </p>
+          </div>
+
+          <div class="format-filter" role="tablist" aria-label="Filter treatments by delivery format">
+            <button type="button" class="format-pill is-active" role="tab" aria-selected="true" data-format="all">
+              All formats
+            </button>
+            <button type="button" class="format-pill" role="tab" aria-selected="false" data-format="injection">
+              Injections
+            </button>
+            <button type="button" class="format-pill" role="tab" aria-selected="false" data-format="capsule">
+              Capsules
+            </button>
+          </div>
+        </div>
+
+        <div class="specialty-grid">
+          <!-- Left Treatment Selector Panel -->
+          <div class="rx-selector-panel" role="listbox" aria-label="Select a prescription treatment" id="rxSelectorList">
+            <!-- Rendered & updated via js/main.js -->
+          </div>
+
+          <!-- Right Dynamic Product Detail Stage -->
+          <article class="rx-detail-card" id="rxDetailCard" aria-live="polite">
+            <div class="rx-visual-stage">
+              <div class="rx-stage-badges">
+                <span class="rx-category-chip" id="rxCategoryChip">Weight Loss · Injection</span>
+                <span class="rx-shipping-chip">Discreet Rx Delivery</span>
+              </div>
+
+              <img
+                src="assets/images/product-injection.jpg"
+                alt="Precision weekly injection vial and dosing pen"
+                class="rx-product-image"
+                id="rxProductImage"
+              />
+              <span class="rx-visual-note">Clinician-reviewed prescription</span>
+            </div>
+
+            <div class="rx-detail-body">
+              <h3 class="rx-detail-title" id="rxDetailTitle">GLP-1 Weekly Weight Injection</h3>
+              <p class="rx-detail-desc" id="rxDetailDesc">
+                Once-weekly prescription metabolic therapy formulated to curb cravings, steady blood sugar, and support sustainable weight reduction.
+              </p>
+
+              <div class="rx-specs" id="rxSpecs">
+                <span class="rx-spec-chip">1x Weekly Dose</span>
+                <span class="rx-spec-chip">30-Day Cold-Pack Kit</span>
+                <span class="rx-spec-chip">Physician Follow-Up</span>
+              </div>
+
+              <div class="rx-detail-footer">
+                <a href="intake.html" class="btn-rx-cta" id="rxCtaBtn">Start evaluation →</a>
+                <div class="rx-price-note">
+                  <strong id="rxPrice">From $129/mo</strong>
+                  <span>HSA / FSA eligible</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5B: How Verve Works (Just Before Product Section) -->
+    <section class="how-works-section" id="how-verve-works" aria-label="How VerveHealth works">
+      <div class="how-works-container">
+        <div class="how-works-card">
+          <div class="how-works-content">
+            <span class="section-eyebrow">Simple 3-Step Care</span>
+            <h2 class="how-works-title">How Verve works</h2>
+
+            <ol class="how-steps-list" id="howStepsList">
+              <li class="how-step is-active" data-step="0" tabindex="0" role="button" aria-pressed="true">
+                <div class="how-step-head">
+                  <span class="how-step-num">01</span>
+                  <h3 class="how-step-heading">Request your treatment</h3>
+                </div>
+                <p class="how-step-desc">
+                  Complete a private 5-minute online intake covering your health history, symptoms, and weight or vitality goals.
+                </p>
+              </li>
+
+              <li class="how-step" data-step="1" tabindex="0" role="button" aria-pressed="false">
+                <div class="how-step-head">
+                  <span class="how-step-num">02</span>
+                  <h3 class="how-step-heading">Connect with a clinician</h3>
+                </div>
+                <p class="how-step-desc">
+                  A board-certified provider licensed in your state reviews your intake and prescribes the ideal injection or capsule plan.
+                </p>
+              </li>
+
+              <li class="how-step" data-step="2" tabindex="0" role="button" aria-pressed="false">
+                <div class="how-step-head">
+                  <span class="how-step-num">03</span>
+                  <h3 class="how-step-heading">Discreet doorstep delivery</h3>
+                </div>
+                <p class="how-step-desc">
+                  Your prescription ships free in unmarked packaging with ongoing clinician check-ins—adjust or pause anytime.
+                </p>
+              </li>
+            </ol>
+
+            <a href="intake.html" class="how-works-cta">Start your consultation →</a>
+          </div>
+
+          <div class="how-works-media">
+            <img
+              src="assets/images/card-hormone.jpg"
+              alt="Smiling VerveHealth member in warm natural window light"
+              class="how-works-image"
+              id="howWorksImage"
+              loading="lazy"
+            />
+            <div class="how-works-scrim" aria-hidden="true"></div>
+            <div class="how-works-badge" id="howWorksBadge">
+              <span class="how-badge-dot" aria-hidden="true"></span>
+              <span id="howWorksBadgeText">Step 01 · 5-Min Online Assessment</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Portrait Clinical Product Cards Slider -->
+    <section class="poster-shop-section" id="shop-products" aria-label="Featured Verve prescription products">
+      <div class="poster-shop-header">
+        <p class="poster-shop-statement">
+          Clinically informed. Research-backed. Built for weight loss &amp; intimate vitality.
+        </p>
+
+        <div class="poster-shop-actions">
+          <div class="slider-controls" aria-label="Product lineup controls">
+            <button
+              type="button"
+              class="slider-arrow"
+              id="posterShopPrev"
+              aria-label="Previous products"
+              disabled
+            >
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M10 3.5L5.5 8l4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              class="slider-arrow"
+              id="posterShopNext"
+              aria-label="Next products"
+            >
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M6 3.5L10.5 8 6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+          <a href="products.html" class="btn-shop-all">Shop all Verve products</a>
+        </div>
+      </div>
+
+      <div class="poster-shop-track" id="posterShopTrack" tabindex="0" role="region" aria-label="Scrollable Verve products">
+        <a href="intake.html?product=glp1-injection" class="poster-card">
+          <img src="assets/images/product-injection.jpg" alt="Verve Rx GLP-1 Injection vial and dosing pen" loading="lazy" />
+          <div class="poster-card-scrim" aria-hidden="true"></div>
+          <div class="poster-card-top">
+            <h3 class="poster-card-title">GLP-1<br />Prescriptions</h3>
+            <span class="poster-card-tag">Injection</span>
+          </div>
+          <span class="poster-card-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <path d="M3.5 9h11m0 0L10 4.5M14.5 9L10 13.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+        </a>
+
+        <a href="intake.html?product=metabolic-capsule" class="poster-card">
+          <img src="assets/images/product-capsule.jpg" alt="Verve Daily Rx Metabolic Burn capsule bottle" loading="lazy" />
+          <div class="poster-card-scrim" aria-hidden="true"></div>
+          <div class="poster-card-top">
+            <h3 class="poster-card-title">Metabolic<br />Burn+</h3>
+            <span class="poster-card-tag">Capsule</span>
+          </div>
+          <span class="poster-card-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <path d="M3.5 9h11m0 0L10 4.5M14.5 9L10 13.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+        </a>
+
+        <a href="intake.html?product=vitality-capsule" class="poster-card">
+          <img src="assets/images/product-vitality-capsule.jpg" alt="Verve Vitality Rx capsule jar and capsules" loading="lazy" />
+          <div class="poster-card-scrim" aria-hidden="true"></div>
+          <div class="poster-card-top">
+            <h3 class="poster-card-title">Vitality<br />Booster+</h3>
+            <span class="poster-card-tag">Capsule</span>
+          </div>
+          <span class="poster-card-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <path d="M3.5 9h11m0 0L10 4.5M14.5 9L10 13.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+        </a>
+
+        <a href="intake.html?product=lipo-b12-injection" class="poster-card">
+          <img src="assets/images/product-b12-injection.jpg" alt="Verve B12 Lipo metabolic injection vial" loading="lazy" />
+          <div class="poster-card-scrim" aria-hidden="true"></div>
+          <div class="poster-card-top">
+            <h3 class="poster-card-title">B12 + Lipo<br />Injection</h3>
+            <span class="poster-card-tag">Injection</span>
+          </div>
+          <span class="poster-card-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <path d="M3.5 9h11m0 0L10 4.5M14.5 9L10 13.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+        </a>
+
+        <a href="intake.html?product=stamina-drive-capsule" class="poster-card">
+          <img src="assets/images/product-stamina-capsule.jpg" alt="Verve Stamina Rx daily capsule bottle" loading="lazy" />
+          <div class="poster-card-scrim" aria-hidden="true"></div>
+          <div class="poster-card-top">
+            <h3 class="poster-card-title">Stamina &amp;<br />Drive+</h3>
+            <span class="poster-card-tag">Capsule</span>
+          </div>
+          <span class="poster-card-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <path d="M3.5 9h11m0 0L10 4.5M14.5 9L10 13.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+        </a>
+
+        <a href="intake.html?product=peptide-libido-injection" class="poster-card">
+          <img src="assets/images/product-peptide-injection.jpg" alt="Verve Peptide Rx clinical treatment kit" loading="lazy" />
+          <div class="poster-card-scrim" aria-hidden="true"></div>
+          <div class="poster-card-top">
+            <h3 class="poster-card-title">Peptide<br />Libido Rx</h3>
+            <span class="poster-card-tag">Injection</span>
+          </div>
+          <span class="poster-card-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <path d="M3.5 9h11m0 0L10 4.5M14.5 9L10 13.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Section 7: Scroll Curtain Reveal & Interactive 3-Pillar Showcase -->
+    <section class="journey-section" id="journey-guide" aria-label="Your health journey with Verve">
+      <div class="journey-scroll-stage" id="journeyStage">
+        <div class="journey-sticky" id="journeySticky">
+          <!-- Base Light Layer -->
+          <div class="journey-layer journey-layer-light">
+            <div class="journey-text-wrap">
+              <span class="journey-eyebrow">Personalized Medicine · Modern Care</span>
+              <h2 class="journey-display">
+                YOUR HEALTH IS A JOURNEY<br />
+                VERVE IS YOUR GUIDE
+              </h2>
+            </div>
+          </div>
+
+          <!-- Rising Photo Curtain Layer -->
+          <div class="journey-layer journey-layer-photo" id="journeyCurtain" aria-hidden="true">
+            <img
+              src="assets/images/card-metabolic.jpg"
+              alt=""
+              class="journey-photo"
+              id="journeyPhoto"
+              loading="lazy"
+            />
+            <div class="journey-photo-scrim"></div>
+            <div class="journey-text-wrap">
+              <span class="journey-eyebrow journey-eyebrow-light">Personalized Medicine · Modern Care</span>
+              <p class="journey-display journey-display-light">
+                YOUR HEALTH IS A JOURNEY<br />
+                <span class="journey-accent">VERVE</span> IS YOUR GUIDE
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3-Pillar Interactive Feature Slider -->
+      <div class="pillars-showcase">
+        <div class="pillars-container">
+          <div class="pillars-viewport">
+            <div class="pillars-track" id="pillarsTrack">
+              <!-- Slide 1 -->
+              <article class="pillar-slide">
+                <div class="pillar-media">
+                  <img
+                    src="assets/images/plan-consult.jpg"
+                    alt="Doctor smiling with patient during a virtual video consultation"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="pillar-copy">
+                  <h3 class="pillar-title">Expert-led virtual care</h3>
+                  <p class="pillar-desc">
+                    Connect with a board-certified clinician who takes time to understand your symptoms, lab markers, and long-term goals. Your plan is built around your physiology—never one-size-fits-all.
+                  </p>
+                  <a href="how-it-works.html" class="pillar-link">How virtual visits work →</a>
+                </div>
+              </article>
+
+              <!-- Slide 2 -->
+              <article class="pillar-slide">
+                <div class="pillar-media">
+                  <img
+                    src="assets/images/product-injection.jpg"
+                    alt="Verve Rx Injection vial and precision dosing pen"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="pillar-copy">
+                  <h3 class="pillar-title">Personalized Rx treatments</h3>
+                  <p class="pillar-desc">
+                    No two bodies respond the same. Your tailored Verve Care Plan pairs precision weekly injections or daily capsules with clinician monitoring as your goals evolve.
+                  </p>
+                  <a href="products.html" class="pillar-link">Explore treatments →</a>
+                </div>
+              </article>
+
+              <!-- Slide 3 -->
+              <article class="pillar-slide">
+                <div class="pillar-media">
+                  <img
+                    src="assets/images/plan-labs.jpg"
+                    alt="Verve at-home diagnostic lab kit box"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="pillar-copy">
+                  <h3 class="pillar-title">Transparent &amp; HSA/FSA ready</h3>
+                  <p class="pillar-desc">
+                    Book a same-day virtual evaluation in minutes—no waiting rooms or surprise clinic fees. Major insurance support, HSA/FSA eligibility, and clear self-pay pricing keep care accessible.
+                  </p>
+                  <a href="pricing.html" class="pillar-link">Check your coverage →</a>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="pillars-tabs" role="tablist" aria-label="Care journey pillars">
+            <button type="button" class="pillar-tab is-active" role="tab" aria-selected="true" data-pillar="0">
+              Expert-led care
+            </button>
+            <button type="button" class="pillar-tab" role="tab" aria-selected="false" data-pillar="1">
+              Personalized Rx
+            </button>
+            <button type="button" class="pillar-tab" role="tab" aria-selected="false" data-pillar="2">
+              Coverage &amp; HSA
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Patient Reviews & Clinical Outcomes Bento Grid -->
+    <section class="reviews-section" id="patient-stories" aria-label="Patient reviews and clinical outcomes">
+      <div class="reviews-container">
+        <div class="reviews-bento">
+          <!-- Column 1: Big Stat + Animated Clinical Donut Gauge -->
+          <div class="reviews-col">
+            <article class="stat-highlight-card">
+              <div class="stat-card-top">
+                <p class="stat-kicker">Real members. Real results.*</p>
+                <div class="stat-big">450k+</div>
+                <p class="stat-sub">
+                  patients trust Verve with their weight &amp; vitality care.
+                </p>
+              </div>
+              <a href="products.html" class="stat-link">Explore care plans →</a>
+            </article>
+
+            <article class="outcome-card" aria-live="polite">
+              <div class="donut-wrap">
+                <svg class="donut-svg" viewBox="0 0 120 120" aria-hidden="true">
+                  <circle class="donut-track" cx="60" cy="60" r="50" />
+                  <circle class="donut-progress" id="outcomeRing" cx="60" cy="60" r="50" />
+                </svg>
+                <span class="donut-value" id="outcomePercent">84%</span>
+              </div>
+
+              <p class="outcome-caption" id="outcomeCaption">
+                report sustained weight &amp; appetite control after 12 weeks of Verve GLP-1 care.*
+              </p>
+
+              <div class="outcome-controls">
+                <button type="button" class="outcome-btn" id="outcomePrev" aria-label="Previous outcome stat">
+                  <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                    <path d="M8.75 3.5L5.25 7l3.5 3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+                <button type="button" class="outcome-btn" id="outcomeNext" aria-label="Next outcome stat">
+                  <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                    <path d="M5.25 3.5L8.75 7l-3.5 3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Column 2: Auto-Sliding Verified Patient Reviews Ticker -->
+          <div class="reviews-feed-card" aria-label="Verified member testimonials">
+            <div class="reviews-feed-track">
+              <article class="review-entry">
+                <blockquote class="review-quote">
+                  “My Verve clinician actually listened to my lab history instead of rushing me. Twelve weeks on the weekly injection, I feel steady, light, and energized.”
+                </blockquote>
+                <div class="review-author">
+                  <img src="assets/images/avatar-1.jpg" alt="Portrait of Hannah K." class="review-avatar" loading="lazy" />
+                  <div>
+                    <strong class="review-name">Hannah K.</strong>
+                    <span class="review-tag">GLP-1 Weekly Injection</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="review-entry">
+                <blockquote class="review-quote">
+                  “I wanted a needle-free option for weight management. The Metabolic Burn capsules curbed my evening cravings within the first ten days.”
+                </blockquote>
+                <div class="review-author">
+                  <img src="assets/images/avatar-2.jpg" alt="Portrait of Elena R." class="review-avatar" loading="lazy" />
+                  <div>
+                    <strong class="review-name">Elena R.</strong>
+                    <span class="review-tag">Metabolic Burn Capsules</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="review-entry">
+                <blockquote class="review-quote">
+                  “Zero awkward waiting rooms. Everything—from private physician review to discreet doorstep delivery—was handled in 48 hours.”
+                </blockquote>
+                <div class="review-author">
+                  <img src="assets/images/avatar-4.jpg" alt="Portrait of Marcus D." class="review-avatar" loading="lazy" />
+                  <div>
+                    <strong class="review-name">Marcus D.</strong>
+                    <span class="review-tag">Vitality Booster Capsules</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="review-entry">
+                <blockquote class="review-quote">
+                  “The B12 + Lipo protocol paired with regular clinician messaging completely turned my afternoon fatigue around.”
+                </blockquote>
+                <div class="review-author">
+                  <img src="assets/images/avatar-3.jpg" alt="Portrait of Maya T." class="review-avatar" loading="lazy" />
+                  <div>
+                    <strong class="review-name">Maya T.</strong>
+                    <span class="review-tag">Lipotropic B12 Injection</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="review-entry">
+                <blockquote class="review-quote">
+                  “Having a single clinic manage my hormone balance and stamina capsules changed my confidence and sleep quality.”
+                </blockquote>
+                <div class="review-author">
+                  <img src="assets/images/avatar-6.jpg" alt="Portrait of Daniel P." class="review-avatar" loading="lazy" />
+                  <div>
+                    <strong class="review-name">Daniel P.</strong>
+                    <span class="review-tag">Hormone &amp; Stamina Rx</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="review-entry">
+                <blockquote class="review-quote">
+                  “Starting the peptide vitality protocol felt effortless—my doctor adjusted the micro-dose smoothly based on my check-ins.”
+                </blockquote>
+                <div class="review-author">
+                  <img src="assets/images/avatar-5.jpg" alt="Portrait of Chloe S." class="review-avatar" loading="lazy" />
+                  <div>
+                    <strong class="review-name">Chloe S.</strong>
+                    <span class="review-tag">Peptide Libido Rx</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Duplicate Set for Seamless Loop -->
+              <article class="review-entry" aria-hidden="true">
+                <blockquote class="review-quote">
+                  “My Verve clinician actually listened to my lab history instead of rushing me. Twelve weeks on the weekly injection, I feel steady, light, and energized.”
+                </blockquote>
+                <div class="review-author">
+                  <img src="assets/images/avatar-1.jpg" alt="" class="review-avatar" loading="lazy" />
+                  <div>
+                    <strong class="review-name">Hannah K.</strong>
+                    <span class="review-tag">GLP-1 Weekly Injection</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="review-entry" aria-hidden="true">
+                <blockquote class="review-quote">
+                  “I wanted a needle-free option for weight management. The Metabolic Burn capsules curbed my evening cravings within the first ten days.”
+                </blockquote>
+                <div class="review-author">
+                  <img src="assets/images/avatar-2.jpg" alt="" class="review-avatar" loading="lazy" />
+                  <div>
+                    <strong class="review-name">Elena R.</strong>
+                    <span class="review-tag">Metabolic Burn Capsules</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="review-entry" aria-hidden="true">
+                <blockquote class="review-quote">
+                  “Zero awkward waiting rooms. Everything—from private physician review to discreet doorstep delivery—was handled in 48 hours.”
+                </blockquote>
+                <div class="review-author">
+                  <img src="assets/images/avatar-4.jpg" alt="" class="review-avatar" loading="lazy" />
+                  <div>
+                    <strong class="review-name">Marcus D.</strong>
+                    <span class="review-tag">Vitality Booster Capsules</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="review-entry" aria-hidden="true">
+                <blockquote class="review-quote">
+                  “The B12 + Lipo protocol paired with regular clinician messaging completely turned my afternoon fatigue around.”
+                </blockquote>
+                <div class="review-author">
+                  <img src="assets/images/avatar-3.jpg" alt="" class="review-avatar" loading="lazy" />
+                  <div>
+                    <strong class="review-name">Maya T.</strong>
+                    <span class="review-tag">Lipotropic B12 Injection</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="review-entry" aria-hidden="true">
+                <blockquote class="review-quote">
+                  “Having a single clinic manage my hormone balance and stamina capsules changed my confidence and sleep quality.”
+                </blockquote>
+                <div class="review-author">
+                  <img src="assets/images/avatar-6.jpg" alt="" class="review-avatar" loading="lazy" />
+                  <div>
+                    <strong class="review-name">Daniel P.</strong>
+                    <span class="review-tag">Hormone &amp; Stamina Rx</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="review-entry" aria-hidden="true">
+                <blockquote class="review-quote">
+                  “Starting the peptide vitality protocol felt effortless—my doctor adjusted the micro-dose smoothly based on my check-ins.”
+                </blockquote>
+                <div class="review-author">
+                  <img src="assets/images/avatar-5.jpg" alt="" class="review-avatar" loading="lazy" />
+                  <div>
+                    <strong class="review-name">Chloe S.</strong>
+                    <span class="review-tag">Peptide Libido Rx</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Column 3: Looping Member Video Card + Dark Pine CTA Card -->
+          <div class="reviews-col">
+            <article class="spotlight-story-card">
+              <video
+                class="spotlight-video"
+                id="spotlightVideo"
+                autoplay
+                muted
+                loop
+                playsinline
+                poster="assets/images/card-hormone.jpg"
+                aria-label="Woman using her VerveHealth care plan"
+              >
+                <source src="assets/videos/member-story.mp4" type="video/mp4" />
+              </video>
+              <div class="spotlight-scrim" aria-hidden="true"></div>
+
+              <button
+                type="button"
+                class="spotlight-audio-btn"
+                id="spotlightToggle"
+                aria-pressed="false"
+                aria-label="Toggle member story caption"
+              >
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M4 8.2h3l4.5-3.5v10.6L7 11.8H4V8.2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M14.2 7.2a4.2 4.2 0 010 5.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+                <span id="spotlightBtnLabel">Read story</span>
+              </button>
+
+              <div class="spotlight-caption-box" id="spotlightCaption" hidden>
+                <p>
+                  “Within two months on my Verve care plan, my energy, sleep, and confidence felt like myself again.”
+                </p>
+              </div>
+
+              <div class="spotlight-footer">
+                <span class="spotlight-member">Claire M. · Verified Verve Member</span>
+              </div>
+            </article>
+
+            <article class="reviews-cta-card">
+              <h3 class="reviews-cta-title">
+                Meet with a Verve clinician to start feeling like yourself again
+              </h3>
+              <a href="intake.html" class="reviews-cta-link">Book a visit →</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: Frequently Asked Questions -->
+    <section class="faq-section" id="faq" aria-label="Frequently asked questions">
+      <div class="faq-container">
+        <div class="faq-grid">
+          <div class="faq-intro">
+            <span class="section-eyebrow">Questions &amp; Answers</span>
+            <h2 class="faq-title">Everything you want to know about Verve</h2>
+            <p class="faq-subtitle">
+              Clear answers about our virtual clinician reviews, weight-management and vitality formulations, discreet delivery, and pricing.
+            </p>
+
+            <div class="faq-filters" role="tablist" aria-label="Filter questions by topic">
+              <button type="button" class="faq-filter-pill is-active" role="tab" aria-selected="true" data-faq-filter="all">
+                All
+              </button>
+              <button type="button" class="faq-filter-pill" role="tab" aria-selected="false" data-faq-filter="treatments">
+                Treatments
+              </button>
+              <button type="button" class="faq-filter-pill" role="tab" aria-selected="false" data-faq-filter="delivery">
+                Process &amp; Delivery
+              </button>
+              <button type="button" class="faq-filter-pill" role="tab" aria-selected="false" data-faq-filter="pricing">
+                Pricing &amp; HSA
+              </button>
+            </div>
+
+            <div class="faq-help-box">
+              <p class="faq-help-title">Still unsure which plan fits you?</p>
+              <p class="faq-help-text">Message our care team anytime or start a quick online intake—zero commitment until prescribed.</p>
+              <button type="button" class="faq-help-btn" id="faqOpenAssistant">Chat with Verve Care →</button>
+            </div>
+          </div>
+
+          <div class="faq-list" id="faqList">
+            <article class="faq-item is-open" data-faq-topic="delivery">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="true"
+                aria-controls="faq-panel-1"
+                id="faq-btn-1"
+              >
+                <span class="faq-question">How does a Verve online consultation work?</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M8 3.2v9.6M3.2 8h9.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  </svg>
+                </span>
+              </button>
+              <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+                <div class="faq-panel-inner">
+                  <p>
+                    Complete a private 5-minute health intake online covering your medical history, goals, and any recent labs. A board-certified clinician licensed in your state reviews your profile (or joins a quick video visit where required) and builds a personalized treatment plan within 24–48 hours.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="faq-item" data-faq-topic="treatments">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-2"
+                id="faq-btn-2"
+              >
+                <span class="faq-question">Should I choose weekly injections or daily capsules?</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M8 3.2v9.6M3.2 8h9.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  </svg>
+                </span>
+              </button>
+              <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2">
+                <div class="faq-panel-inner">
+                  <p>
+                    Both weight-loss and sexual vitality therapies are available as micro-dosed injections or needle-free capsules. Injections offer steady once-weekly or targeted absorption, while capsules fit an effortless daily or on-demand routine. Your Verve clinician will recommend the best format based on your health profile and preference.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="faq-item" data-faq-topic="delivery">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-3"
+                id="faq-btn-3"
+              >
+                <span class="faq-question">Is packaging discreet and how fast does shipping take?</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M8 3.2v9.6M3.2 8h9.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  </svg>
+                </span>
+              </button>
+              <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3">
+                <div class="faq-panel-inner">
+                  <p>
+                    Yes—every order ships free in plain, unmarked packaging with no mention of medical contents on the exterior label. Once prescribed, treatments are fulfilled by a licensed US pharmacy and arrive within 2–4 business days (with insulated cold packs for temperature-sensitive injections).
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="faq-item" data-faq-topic="pricing">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-4"
+                id="faq-btn-4"
+              >
+                <span class="faq-question">Does Verve accept insurance or HSA / FSA cards?</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M8 3.2v9.6M3.2 8h9.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  </svg>
+                </span>
+              </button>
+              <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4">
+                <div class="faq-panel-inner">
+                  <p>
+                    We accept most major commercial insurance plans for virtual clinician visits and diagnostic labs, as well as HSA and FSA cards for eligible prescriptions. Prefer not to use insurance? Our transparent monthly self-pay plans include clinician support and pharmacy shipping with zero hidden clinic fees.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="faq-item" data-faq-topic="treatments">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-5"
+                id="faq-btn-5"
+              >
+                <span class="faq-question">Who reviews my medical intake and prescribes medication?</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M8 3.2v9.6M3.2 8h9.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  </svg>
+                </span>
+              </button>
+              <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5">
+                <div class="faq-panel-inner">
+                  <p>
+                    Every consultation is evaluated by a board-certified physician or nurse practitioner licensed in your state. Prescriptions are only issued when clinically appropriate, and you get ongoing direct messaging with your care team for dosing questions or side-effect checks.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="faq-item" data-faq-topic="pricing">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-6"
+                id="faq-btn-6"
+              >
+                <span class="faq-question">Can I adjust my dose, pause, or cancel anytime?</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M8 3.2v9.6M3.2 8h9.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  </svg>
+                </span>
+              </button>
+              <div class="faq-panel" id="faq-panel-6" role="region" aria-labelledby="faq-btn-6">
+                <div class="faq-panel-inner">
+                  <p>
+                    Yes. There are no long-term lock-in contracts. You can request a dose adjustment, switch between injection and capsule options with your clinician, or pause and cancel your subscription anytime directly inside your Patient Portal before your next refill ships.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: Newsletter & Clinical Dispatch -->
+    <section class="newsletter-section" id="newsletter" aria-label="Subscribe to VerveHealth updates">
+      <div class="newsletter-container">
+        <div class="newsletter-card">
+          <div class="newsletter-glow" aria-hidden="true"></div>
+
+          <div class="newsletter-content">
+            <span class="newsletter-eyebrow">Verve Care Dispatch</span>
+            <h2 class="newsletter-title">Smarter care insights, delivered weekly</h2>
+            <p class="newsletter-desc">
+              Get physician-reviewed guides on metabolic health, vitality protocols, and early access to new Rx formulations—zero spam, unsubscribe anytime.
+            </p>
+            <ul class="newsletter-perks">
+              <li>
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 8.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Clinician-written notes</span>
+              </li>
+              <li>
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 8.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Member-only lab offers</span>
+              </li>
+              <li>
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 8.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Private &amp; HIPAA-respectful</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="newsletter-form-wrap">
+            <p class="newsletter-topics-label">I'm interested in updates on:</p>
+            <div class="newsletter-topics" role="group" aria-label="Newsletter topics">
+              <button type="button" class="topic-chip is-selected" aria-pressed="true" data-topic="Weight Loss">
+                Weight Loss
+              </button>
+              <button type="button" class="topic-chip is-selected" aria-pressed="true" data-topic="Vitality Boosters">
+                Vitality Boosters
+              </button>
+              <button type="button" class="topic-chip" aria-pressed="false" data-topic="Lab Panels">
+                Lab Panels
+              </button>
+            </div>
+
+            <form class="newsletter-form" id="newsletterForm" novalidate>
+              <label for="newsletterEmail" class="sr-only">Email address</label>
+              <div class="newsletter-input-row">
+                <input
+                  type="email"
+                  id="newsletterEmail"
+                  name="email"
+                  class="newsletter-input"
+                  placeholder="Enter your email address"
+                  autocomplete="email"
+                  required
+                />
+                <button type="submit" class="newsletter-submit">Subscribe →</button>
+              </div>
+              <p class="newsletter-feedback" id="newsletterFeedback" role="status" aria-live="polite"></p>
+            </form>
+
+            <p class="newsletter-legal">
+              By subscribing, you agree to receive clinical wellness updates from VerveHealth. You can opt out in one click anytime.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer with Monumental Brand Wordmark -->
+  <footer class="site-footer" aria-label="Footer">
+    <div class="footer-container">
+      <!-- 6-Column Navigation Directory -->
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h3 class="footer-heading">Goals &amp; Symptoms</h3>
+          <ul class="footer-links">
+            <li><a href="#care-programs">Weight management</a></li>
+            <li><a href="#care-programs">Cravings &amp; appetite</a></li>
+            <li><a href="#care-programs">Low energy &amp; fatigue</a></li>
+            <li><a href="#shop-products">Drive &amp; intimate stamina</a></li>
+            <li><a href="#care-programs">Sleep &amp; cortisol</a></li>
+            <li><a href="#care-programs">Hormone balance</a></li>
+            <li><a href="#care-programs">Brain fog &amp; focus</a></li>
+            <li><a href="#care-programs">Longevity biomarkers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Treatments</h3>
+          <ul class="footer-links">
+            <li><a href="#shop-products">GLP-1 Weekly Injection</a></li>
+            <li><a href="#shop-products">Metabolic Burn Capsules</a></li>
+            <li><a href="#shop-products">B12 + Lipo Injection</a></li>
+            <li><a href="#shop-products">Vitality Booster Capsules</a></li>
+            <li><a href="#shop-products">Peptide Libido Rx</a></li>
+            <li><a href="#shop-products">Stamina &amp; Drive+</a></li>
+            <li><a href="#care-programs">At-Home Lab Panels</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">How Verve Works</h3>
+          <ul class="footer-links">
+            <li><a href="intake.html">5-Minute Online Intake</a></li>
+            <li><a href="how-it-works.html">Virtual Clinician Visits</a></li>
+            <li><a href="how-it-works.html">Discreet Rx Delivery</a></li>
+            <li><a href="#care-tracker">Care Progress Tracker</a></li>
+            <li><a href="portal.html">Patient Portal</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Insurance &amp; Pricing</h3>
+          <ul class="footer-links">
+            <li><a href="pricing.html">Coverage &amp; pricing</a></li>
+            <li><a href="pricing.html">HSA / FSA eligible</a></li>
+            <li><a href="pricing.html">Transparent self-pay</a></li>
+            <li><a href="#faq">Insurance FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">About Verve</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">Our Clinical Team</a></li>
+            <li><a href="#patient-stories">Member Stories</a></li>
+            <li><a href="#faq">FAQ / Help Center</a></li>
+            <li><a href="about.html">50-State Availability</a></li>
+            <li><a href="intake.html">Contact Care Team</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Partner With Us</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">For Employers</a></li>
+            <li><a href="about.html">For Health Systems</a></li>
+            <li><a href="about.html">For Clinicians</a></li>
+            <li><a href="products.html">Pharmacy Partners</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Community Subscribe + Social Row -->
+      <div class="footer-utility-row">
+        <div class="footer-community">
+          <p class="footer-heading">Join Verve Community</p>
+          <form class="footer-subscribe-form" id="footerSubscribeForm" novalidate>
+            <label for="footerEmail" class="sr-only">Email address</label>
+            <input
+              type="email"
+              id="footerEmail"
+              class="footer-email-input"
+              placeholder="Email"
+              autocomplete="email"
+              required
+            />
+            <button type="submit" class="footer-subscribe-btn">Subscribe</button>
+          </form>
+          <p class="footer-form-note" id="footerFormNote" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="footer-social-wrap">
+          <p class="footer-heading">Connect with Verve</p>
+          <div class="footer-social-list">
+            <a href="#instagram" class="footer-social-link" aria-label="Verve on Instagram">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <rect x="3" y="3" width="14" height="14" rx="4" stroke="currentColor" stroke-width="1.7" />
+                <circle cx="10" cy="10" r="3.2" stroke="currentColor" stroke-width="1.7" />
+                <circle cx="14.2" cy="5.8" r="1" fill="currentColor" />
+              </svg>
+            </a>
+            <a href="#facebook" class="footer-social-link" aria-label="Verve on Facebook">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M11.5 17v-6.2h2.1l.3-2.4h-2.4V6.9c0-.7.2-1.2 1.2-1.2H14V3.5c-.3 0-1.1-.1-2-.1-2 0-3.3 1.2-3.3 3.4v1.6H6.5v2.4h2.2V17h2.8z" fill="currentColor" />
+              </svg>
+            </a>
+            <a href="#linkedin" class="footer-social-link" aria-label="Verve on LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <rect x="3" y="3" width="14" height="14" rx="2.5" stroke="currentColor" stroke-width="1.7" />
+                <path d="M6.8 8.8v5M6.8 6.3v.2M10 13.8v-3.2c0-1 .7-1.8 1.7-1.8s1.5.7 1.5 1.8v3.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+              </svg>
+            </a>
+            <a href="#youtube" class="footer-social-link" aria-label="Verve on YouTube">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <rect x="2.5" y="4.8" width="15" height="10.4" rx="3.2" stroke="currentColor" stroke-width="1.7" />
+                <path d="M8.5 7.8l4.2 2.2-4.2 2.2V7.8z" fill="currentColor" />
+              </svg>
+            </a>
+            <a href="#tiktok" class="footer-social-link" aria-label="Verve on TikTok">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M11.6 3.5v8.2a2.8 2.8 0 11-2-2.7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                <path d="M11.6 4.2c.6 1.6 2 2.7 3.8 2.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Monumental Full-Width Verve Logo -->
+      <div class="footer-mega-brand" aria-hidden="true">
+        <span class="footer-mega-mark">
+          <svg viewBox="0 0 120 120" fill="none">
+            <rect width="120" height="120" rx="32" fill="#0e221c" />
+            <path
+              d="M24 62h17l11-26 16 48 11-22h17"
+              stroke="#3dd6a5"
+              stroke-width="10"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </span>
+        <span class="footer-mega-wordmark">Verve</span>
+      </div>
+
+      <!-- Bottom Trust Badges & Legal Strip -->
+      <div class="footer-bottom-bar">
+        <div class="footer-trust-badges">
+          <span class="footer-cert-badge">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M8 1.5l5 2v3.8c0 3.2-2.1 5.8-5 6.9-2.9-1.1-5-3.7-5-6.9V3.5l5-2z" stroke="currentColor" stroke-width="1.5" />
+              <path d="M5.7 8l1.6 1.6 3.2-3.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            HIPAA Protected
+          </span>
+          <span class="footer-cert-badge">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5" />
+              <path d="M5.5 8l1.7 1.7L10.7 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            US Licensed Pharmacy
+          </span>
+        </div>
+
+        <nav class="footer-legal-links" aria-label="Legal">
+          <a href="legal.html#privacy">Privacy Policy</a>
+          <a href="legal.html#terms">Terms &amp; Conditions</a>
+          <a href="legal.html#telehealth-consent">Telehealth Consent</a>
+        </nav>
+
+        <p class="footer-copyright">© 2026 VerveHealth, Inc. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Treatment Bag Drawer -->
+  <div class="bag-backdrop" id="bagBackdrop" hidden></div>
+  <aside class="bag-drawer" id="bagDrawer" aria-label="Treatment bag" hidden>
+    <div class="bag-header">
+      <h2>Your Treatment Bag</h2>
+      <button type="button" class="bag-close" id="bagClose" aria-label="Close bag">×</button>
+    </div>
+    <div class="bag-items" id="bagItemsList"></div>
+    <div class="bag-footer">
+      <div class="bag-subtotal-row">
+        <span>Estimated Total</span>
+        <span id="bagSubtotal">$0.00</span>
+      </div>
+      <a href="checkout.html" class="btn-checkout-full">Continue to Checkout →</a>
+    </div>
+  </aside>
+
+  <!-- Fixed Site-Wide Chat Widget -->
+  <div class="assistant-widget">
+    <div class="assistant-popover" id="assistantPopover" hidden>
+      <div class="assistant-popover-header">
+        <span>Ask Verve Care Team</span>
+        <button type="button" class="popover-close" id="closeAssistant" aria-label="Close assistant">×</button>
+      </div>
+      <p class="assistant-popover-body">
+        Need help checking insurance or choosing the right clinician? Start a 2-minute intake or browse our visit options.
+      </p>
+      <a href="intake.html" class="assistant-cta">Check visit availability →</a>
+    </div>
+
+    <button
+      type="button"
+      class="assistant-pill"
+      id="assistantToggle"
+      aria-expanded="false"
+      aria-controls="assistantPopover"
+    >
+      <span class="assistant-icon-badge" aria-hidden="true">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none">
+          <path
+            d="M3 3.5h10a1.5 1.5 0 011.5 1.5v5.5A1.5 1.5 0 0113 12H6.5L3.5 14v-2H3A1.5 1.5 0 011.5 10.5V5A1.5 1.5 0 013 3.5z"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </span>
+      <span>Ask Verve</span>
+    </button>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/flow.js"></script>
+</body>
+</html>

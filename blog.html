@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clinical Care Guide — VerveHealth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="header-shell">
+      <div class="header-left">
+        <a href="index.html" class="brand-logo" aria-label="VerveHealth Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+              <rect width="28" height="28" rx="8" fill="#3DD6A5" />
+              <path d="M7.5 14.5h3.2l2.1-4.8 3.1 8.6 2.1-3.8h2.5" stroke="#0B221C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="brand-wordmark">Verve</span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li class="nav-item"><a href="products.html" class="nav-link">Treatments</a></li>
+            <li class="nav-item"><a href="how-it-works.html" class="nav-link">How it works</a></li>
+            <li class="nav-item"><a href="pricing.html" class="nav-link">Insurance &amp; pricing</a></li>
+            <li class="nav-item"><a href="about.html" class="nav-link">About Verve</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="header-right">
+        <button type="button" class="header-cart-btn" data-open-bag aria-label="Open treatment bag">
+          <span>Bag</span>
+          <span class="cart-badge-count is-empty" data-cart-count>0</span>
+        </button>
+        <a href="portal.html" class="btn btn-outline desktop-only">Patient Portal</a>
+        <a href="intake.html" class="btn btn-primary">Book a visit</a>
+        <button type="button" class="mobile-toggle" id="mobileMenuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="header-scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav aria-label="Mobile navigation">
+        <a href="products.html" class="mobile-link">Treatments</a>
+        <a href="how-it-works.html" class="mobile-link">How it works</a>
+        <a href="pricing.html" class="mobile-link">Insurance &amp; pricing</a>
+        <a href="about.html" class="mobile-link">About Verve</a>
+        <div class="mobile-actions">
+          <a href="portal.html" class="btn btn-outline">Patient Portal</a>
+          <a href="intake.html" class="btn btn-primary">Book a visit</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero" style="padding:76px 0 54px;">
+      <div class="page-container">
+        <div class="page-breadcrumb">
+          <a href="index.html">Home</a> <span>/</span> <a href="index.html#care-programs">Care Guides</a> <span>/</span> <span id="blogBreadcrumbTopic">Metabolic Care</span>
+        </div>
+        <div class="blog-meta-pills">
+          <span class="blog-topic-pill" id="blogCategoryTag">Metabolic Care</span>
+          <span class="blog-read-pill" id="blogReadTime">5 min read</span>
+          <span class="blog-read-pill">Medically reviewed by Dr. Elena Vance, MD</span>
+        </div>
+        <h1 class="page-hero-title" id="blogTitle" style="max-width:860px;">Reach Your Metabolic Goals With Science</h1>
+        <p class="page-hero-subtitle" id="blogLead">
+          How weekly GLP-1 pathways, daily metabolic support, and biomarker tracking work together for lasting fat reduction and steady energy.
+        </p>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="page-container">
+        <!-- Topic Switcher Strip -->
+        <div class="blog-topic-switcher" id="blogTopicSwitcher" aria-label="Switch care guide topic"></div>
+
+        <!-- 2-Column Editorial Article + Sticky Quick Recommendations -->
+        <div class="blog-layout">
+          <article class="blog-article-card">
+            <div class="blog-hero-media">
+              <img src="assets/images/card-metabolic.jpg" alt="Care guide visual" id="blogHeroImg" />
+            </div>
+
+            <div class="blog-takeaways">
+              <h2>Clinical Key Takeaways</h2>
+              <ul id="blogTakeaways"></ul>
+            </div>
+
+            <div class="blog-prose" id="blogProse"></div>
+          </article>
+
+          <aside class="blog-sidebar" aria-label="Clinician guide summary">
+            <div class="checkout-panel" style="position:sticky;top:94px;">
+              <span class="section-eyebrow">Clinician Match</span>
+              <h2 style="margin:6px 0 8px;font-size:1.3rem;">Ready for a tailored Rx plan?</h2>
+              <p style="margin:0 0 18px;font-size:0.88rem;color:var(--text-muted);line-height:1.55;">
+                Complete a private 5-minute online intake and get matched with a licensed Verve clinician in your state.
+              </p>
+              <a href="intake.html" id="blogIntakeCta" class="btn-checkout-full" style="margin-bottom:12px;">Start Online Consultation →</a>
+              <a href="#recommended-products" class="btn-secondary-pill" style="width:100%;text-align:center;display:block;">Jump to Recommended Rx</a>
+
+              <hr class="checkout-divider" />
+              <div style="display:flex;align-items:center;gap:12px;">
+                <img src="assets/images/plan-consult.jpg" alt="Dr. Elena Vance, MD" style="width:48px;height:48px;border-radius:50%;object-fit:cover;" />
+                <div>
+                  <strong style="display:block;font-size:0.86rem;">Dr. Elena Vance, MD</strong>
+                  <span style="font-size:0.76rem;color:var(--text-muted);">Medical Reviewer · Board-Certified</span>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Recommended Products For This Care Guide -->
+        <div class="blog-recommended-section" id="recommended-products">
+          <div class="blog-rec-header">
+            <div>
+              <span class="section-eyebrow">Clinician Recommended Rx</span>
+              <h2 class="section-title" id="blogRecHeading">Recommended products for your goal</h2>
+            </div>
+            <a href="products.html" class="btn-secondary-pill">View All Treatments →</a>
+          </div>
+
+          <div class="catalog-grid" id="blogRecommendedGrid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Slide-Over Treatment Bag Drawer -->
+  <div class="bag-backdrop" id="bagBackdrop" hidden></div>
+  <aside class="bag-drawer" id="bagDrawer" aria-label="Treatment bag" hidden>
+    <div class="bag-header">
+      <h2>Your Treatment Bag</h2>
+      <button type="button" class="bag-close" id="bagClose" aria-label="Close bag">×</button>
+    </div>
+    <div class="bag-items" id="bagItemsList"></div>
+    <div class="bag-footer">
+      <div class="bag-subtotal-row">
+        <span>Estimated Total</span>
+        <span id="bagSubtotal">$0.00</span>
+      </div>
+      <a href="checkout.html" class="btn-checkout-full">Continue to Checkout →</a>
+    </div>
+  </aside>
+
+  <footer class="site-footer" aria-label="Footer">
+    <div class="footer-container">
+      <div class="footer-mega-brand" aria-hidden="true">
+        <span class="footer-mega-mark">
+          <svg viewBox="0 0 120 120" fill="none">
+            <rect width="120" height="120" rx="32" fill="#0e221c" />
+            <path d="M24 62h17l11-26 16 48 11-22h17" stroke="#3dd6a5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="footer-mega-wordmark">Verve</span>
+      </div>
+      <div class="footer-bottom-bar">
+        <nav class="footer-legal-links" aria-label="Legal">
+          <a href="legal.html#privacy">Privacy Policy</a>
+          <a href="legal.html#terms">Terms &amp; Conditions</a>
+          <a href="legal.html#telehealth-consent">Telehealth Consent</a>
+        </nav>
+        <p class="footer-copyright">© 2026 VerveHealth, Inc. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/flow.js"></script>
+</body>
+</html>

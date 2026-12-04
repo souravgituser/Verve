@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secure Checkout — VerveHealth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="header-shell">
+      <div class="header-left">
+        <a href="index.html" class="brand-logo" aria-label="VerveHealth Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+              <rect width="28" height="28" rx="8" fill="#3DD6A5" />
+              <path d="M7.5 14.5h3.2l2.1-4.8 3.1 8.6 2.1-3.8h2.5" stroke="#0B221C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="brand-wordmark">Verve</span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li class="nav-item"><a href="products.html" class="nav-link">Treatments</a></li>
+            <li class="nav-item"><a href="intake.html" class="nav-link">Medical Intake</a></li>
+            <li class="nav-item"><a href="pricing.html" class="nav-link">HSA / FSA Info</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="header-right">
+        <span style="font-size:0.82rem;color:rgba(255,255,255,0.8);font-weight:600;">HIPAA Encrypted Checkout</span>
+      </div>
+    </div>
+    <div class="header-scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section class="page-hero" style="padding:72px 0 46px;">
+      <div class="page-container">
+        <div class="page-breadcrumb">
+          <a href="index.html">Home</a> <span>/</span> <a href="products.html">Treatments</a> <span>/</span> <span>Checkout</span>
+        </div>
+        <h1 class="page-hero-title">Discreet Rx Checkout</h1>
+        <p class="page-hero-subtitle">
+          Plain, unmarked pharmacy packaging. HSA/FSA eligible. You're only billed if a licensed Verve clinician approves your treatment plan.
+        </p>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="page-container">
+        <div class="checkout-grid">
+          <!-- Left Checkout Form -->
+          <form class="checkout-panel" id="checkoutForm" novalidate>
+            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:18px;">
+              <h2 class="checkout-block-title" style="margin:0;">
+                <span class="step-pill">1</span>
+                Patient Contact &amp; Shipping Address
+              </h2>
+              <button type="button" id="fillDemoCheckout" class="btn-secondary-pill" style="padding:7px 14px;font-size:0.78rem;">
+                Fill Sample Info
+              </button>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field-group">
+                <label for="coFullName">Full Name</label>
+                <input type="text" id="coFullName" class="field-input" placeholder="Jordan Taylor" required />
+              </div>
+              <div class="field-group">
+                <label for="coEmail">Email for Rx Updates</label>
+                <input type="email" id="coEmail" class="field-input" placeholder="jordan@example.com" required />
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="coAddress">Street Address (Discreet Unmarked Delivery)</label>
+              <input type="text" id="coAddress" class="field-input" placeholder="742 Evergreen Terrace, Apt 4B" required />
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field-group">
+                <label for="coCity">City</label>
+                <input type="text" id="coCity" class="field-input" placeholder="Austin" required />
+              </div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+                <div class="field-group">
+                  <label for="coState">State</label>
+                  <input type="text" id="coState" class="field-input" placeholder="TX" required />
+                </div>
+                <div class="field-group">
+                  <label for="coZip">ZIP</label>
+                  <input type="text" id="coZip" class="field-input" placeholder="78701" required />
+                </div>
+              </div>
+            </div>
+
+            <hr class="checkout-divider" />
+
+            <h2 class="checkout-block-title">
+              <span class="step-pill">2</span>
+              Pharmacy Delivery Speed
+            </h2>
+
+            <div style="display:grid;gap:10px;">
+              <label class="wizard-choice is-selected" style="flex-direction:row;justify-content:space-between;align-items:center;">
+                <span style="display:flex;align-items:center;gap:10px;">
+                  <input type="radio" name="shippingSpeed" data-shipping-cost="0" checked />
+                  <span><strong>Standard Discreet Shipping</strong> (2–4 business days, insulated pack)</span>
+                </span>
+                <strong>FREE</strong>
+              </label>
+
+              <label class="wizard-choice" style="flex-direction:row;justify-content:space-between;align-items:center;">
+                <span style="display:flex;align-items:center;gap:10px;">
+                  <input type="radio" name="shippingSpeed" data-shipping-cost="15" />
+                  <span><strong>Priority Next-Day Cold-Pack</strong> (Overnight air courier)</span>
+                </span>
+                <strong>$15.00</strong>
+              </label>
+            </div>
+
+            <hr class="checkout-divider" />
+
+            <h2 class="checkout-block-title">
+              <span class="step-pill">3</span>
+              Payment Method
+            </h2>
+
+            <div class="payment-tabs" role="tablist">
+              <button type="button" class="pay-tab is-active" data-pay-method="Credit / Debit Card">Card</button>
+              <button type="button" class="pay-tab" data-pay-method="HSA / FSA Card">HSA / FSA</button>
+              <button type="button" class="pay-tab" data-pay-method="Express">Express Pay</button>
+            </div>
+
+            <div id="cardFields">
+              <div class="field-group">
+                <label for="coCardNum">Card Number</label>
+                <input type="text" id="coCardNum" class="field-input" placeholder="4242 •••• •••• 4242" />
+              </div>
+              <div class="form-grid-2">
+                <div class="field-group">
+                  <label for="coExp">Expiration (MM/YY)</label>
+                  <input type="text" id="coExp" class="field-input" placeholder="08/29" />
+                </div>
+                <div class="field-group">
+                  <label for="coCvc">Security Code</label>
+                  <input type="text" id="coCvc" class="field-input" placeholder="842" />
+                </div>
+              </div>
+            </div>
+
+            <p class="checkout-error" id="checkoutError" role="alert"></p>
+
+            <button type="submit" class="btn-checkout-full" style="margin-top:16px;">
+              Complete Order &amp; Submit Rx Review →
+            </button>
+          </form>
+
+          <!-- Right Order Summary -->
+          <aside class="summary-panel" aria-label="Order summary">
+            <h2 class="checkout-block-title" style="margin-bottom:16px;">Treatment Summary</h2>
+
+            <div id="checkoutItems"></div>
+
+            <div class="promo-row">
+              <input type="text" id="promoInput" class="field-input" placeholder="Promo code (try VERVE20)" aria-label="Promo code" />
+              <button type="button" id="applyPromoBtn" class="btn-secondary-pill" style="padding:10px 16px;">Apply</button>
+            </div>
+            <p id="promoMsg" style="margin:0 0 14px;font-size:0.8rem;font-weight:600;"></p>
+
+            <div class="summary-line">
+              <span>Clinician MD Review</span>
+              <strong style="color:#0e6f52;">Included</strong>
+            </div>
+            <div class="summary-line">
+              <span>Subtotal</span>
+              <span id="coSubtotal">$0.00</span>
+            </div>
+            <div class="summary-line" id="coDiscountRow" hidden style="color:#0e6f52;font-weight:700;">
+              <span>Promo Discount (20%)</span>
+              <span id="coDiscount">-$0.00</span>
+            </div>
+            <div class="summary-line">
+              <span>Discreet Shipping</span>
+              <span id="coShipping">FREE</span>
+            </div>
+            <div class="summary-total">
+              <span>Total Due Today</span>
+              <span id="coTotal">$0.00</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-label="Footer">
+    <div class="footer-container">
+      <div class="footer-bottom-bar">
+        <nav class="footer-legal-links" aria-label="Legal">
+          <a href="legal.html#privacy">Privacy Policy</a>
+          <a href="legal.html#terms">Terms &amp; Conditions</a>
+          <a href="legal.html#telehealth-consent">Telehealth Consent</a>
+        </nav>
+        <p class="footer-copyright">© 2026 VerveHealth, Inc. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/flow.js"></script>
+</body>
+</html>
