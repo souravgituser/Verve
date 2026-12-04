@@ -46,10 +46,24 @@ html,
 body {
   margin: 0;
   padding: 0;
+  max-width: 100%;
+  overflow-x: clip;
   font-family: var(--font-sans);
   color: var(--text-dark);
   background-color: var(--bg-page);
   -webkit-font-smoothing: antialiased;
+}
+
+.announcement-bar,
+.programs-section,
+.personalized-section,
+.journey-section,
+.how-works-section,
+.reviews-section,
+.faq-section,
+.newsletter-section,
+.site-footer {
+  overflow-x: clip;
 }
 
 a {
@@ -847,45 +861,133 @@ ul {
 
 @media (max-width: 640px) {
   .announcement-inner {
-    padding: 7px 12px;
+    padding: 7px 10px;
     gap: 6px;
-    font-size: 0.74rem;
+    font-size: 0.72rem;
   }
 
   .header-shell {
-    padding: 11px 18px;
+    padding: 10px 14px;
+    gap: 8px;
     border-bottom-left-radius: 12px;
     border-bottom-right-radius: 12px;
   }
 
+  .header-left {
+    gap: 12px;
+    min-width: 0;
+  }
+
+  .brand-wordmark {
+    font-size: 1.18rem;
+  }
+
+  .brand-mark svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .header-right {
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  .header-right .btn-primary {
+    padding: 7px 11px;
+    font-size: 0.76rem;
+    white-space: nowrap;
+  }
+
+  .mobile-toggle {
+    width: 34px;
+    height: 34px;
+    padding: 7px;
+  }
+}
+
+@media (max-width: 440px) {
+  .header-shell {
+    padding: 8px 10px;
+    gap: 6px;
+  }
+
+  .header-left {
+    gap: 6px;
+  }
+
+  .brand-logo {
+    gap: 6px;
+  }
+
+  .brand-mark svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .brand-wordmark {
+    font-size: 1.02rem;
+  }
+
+  .header-right {
+    gap: 4px;
+  }
+
+  .header-right .btn-primary {
+    padding: 5px 9px;
+    font-size: 0.69rem;
+  }
+
+  .mobile-toggle {
+    width: 30px;
+    height: 30px;
+    padding: 6px;
+  }
+
+  .mobile-toggle-lines {
+    gap: 3.5px;
+  }
+}
+
+@media (max-width: 640px) {
+
   .hero-banner {
-    min-height: 640px;
+    min-height: 620px;
   }
 
   .hero-content {
-    padding: 44px 18px 78px;
-    gap: 24px;
+    padding: 28px 16px 96px;
+    gap: 18px;
+  }
+
+  .hero-kicker {
+    margin-bottom: 10px;
+    font-size: 0.7rem;
+  }
+
+  .hero-title {
+    font-size: clamp(2.45rem, 10.2vw, 4rem);
   }
 
   .hero-progress-nav {
-    left: 18px;
-    right: 18px;
-    bottom: 16px;
+    left: 16px;
+    right: 16px;
+    bottom: 14px;
     gap: 8px;
   }
 
   .hero-subtitle {
-    font-size: 0.94rem;
+    margin-top: 10px;
+    font-size: 0.9rem;
   }
 
   .care-card {
-    padding: 18px;
+    padding: 16px;
     max-width: 100%;
   }
 
   .care-quote {
-    font-size: 1.08rem;
-    min-height: 64px;
+    font-size: 1rem;
+    min-height: auto;
   }
 
   .care-items-grid {
@@ -893,13 +995,28 @@ ul {
   }
 
   .care-tile-title {
-    font-size: 0.7rem;
-    padding: 7px 7px 9px;
+    font-size: 0.68rem;
+    padding: 7px 6px 9px;
   }
 
   .assistant-widget {
-    right: 16px;
-    bottom: 14px;
+    right: 12px;
+    bottom: 12px;
+  }
+
+  .assistant-pill {
+    padding: 6px 12px 6px 6px;
+    gap: 7px;
+    font-size: 0.75rem;
+  }
+
+  .assistant-icon-badge {
+    width: 24px;
+    height: 24px;
+  }
+
+  .assistant-popover {
+    width: min(280px, calc(100vw - 24px));
   }
 }
 
@@ -1698,16 +1815,20 @@ ul {
 @media (max-width: 640px) {
   .personalized-container,
   .ecosystem-strip {
-    padding: 0 18px;
+    padding: 0 16px;
   }
 
   .showcase-frame {
-    border-radius: 22px;
+    border-radius: 18px;
+    padding: 14px;
+  }
+
+  .hud-card {
     padding: 16px;
   }
 
   .hud-sparkline {
-    width: 135px;
+    width: 110px;
   }
 }
 
@@ -2709,7 +2830,7 @@ ul {
   margin: 0;
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: clamp(2.85rem, 8.2vw, 6.9rem);
+  font-size: clamp(2.15rem, 8vw, 6.9rem);
   line-height: 0.92;
   letter-spacing: -0.01em;
   text-transform: uppercase;
@@ -4007,18 +4128,19 @@ ul {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: clamp(14px, 2.4vw, 32px);
+  gap: clamp(10px, 2vw, 32px);
   padding: 16px 0 26px;
   user-select: none;
+  max-width: 100%;
 }
 
 .footer-mega-mark {
-  width: clamp(64px, 13vw, 178px);
-  height: clamp(64px, 13vw, 178px);
+  width: clamp(44px, 12vw, 178px);
+  height: clamp(44px, 12vw, 178px);
   flex-shrink: 0;
   display: inline-flex;
   box-shadow: 0 20px 44px rgba(14, 34, 28, 0.14);
-  border-radius: clamp(16px, 3.2vw, 44px);
+  border-radius: clamp(12px, 3vw, 44px);
 }
 
 .footer-mega-mark svg {
@@ -4029,7 +4151,7 @@ ul {
 
 .footer-mega-wordmark {
   font-weight: 800;
-  font-size: clamp(4.8rem, 19vw, 17rem);
+  font-size: clamp(3.3rem, 17vw, 17rem);
   line-height: 0.85;
   letter-spacing: -0.055em;
   color: var(--surface-header-solid);
